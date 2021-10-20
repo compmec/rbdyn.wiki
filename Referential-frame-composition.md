@@ -146,7 +146,7 @@ And so, the objective is find ```r``` such it gives the correct ```R```.
 As we can see, doing a rotation of ```theta``` with the direction ```u``` has the same result of doing a rotation of ```-theta``` in the direction ```-u```. So, to make the transformation we define
 
 <p align="center">
-<a href="https://www.codecogs.com/eqnedit.php?latex=\dpi{120}&space;\bg_white&space;\theta&space;=&space;\arcsin&space;\dfrac{\|\vec{v}\|}{2}&space;\&space;\&space;\Leftrightarrow&space;\theta&space;\in&space;\left[-\dfrac{\pi}{2},&space;\&space;\dfrac{\pi}{2}\right]" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\dpi{120}&space;\bg_white&space;\theta&space;=&space;\arcsin&space;\dfrac{\|\vec{v}\|}{2}&space;\&space;\&space;\Leftrightarrow&space;\theta&space;\in&space;\left[-\dfrac{\pi}{2},&space;\&space;\dfrac{\pi}{2}\right]" title="\theta = \arcsin \dfrac{\|\vec{v}\|}{2} \ \ \Leftrightarrow \theta \in \left[-\dfrac{\pi}{2}, \ \dfrac{\pi}{2}\right]" /></a></p>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\dpi{120}&space;\bg_white&space;\theta&space;=&space;\arcsin&space;\dfrac{\|\vec{v}\|}{2}&space;\&space;\&space;\Leftrightarrow&space;\theta&space;\in&space;\left[0,&space;\&space;\dfrac{\pi}{2}\right]" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\dpi{120}&space;\bg_white&space;\theta&space;=&space;\arcsin&space;\dfrac{\|\vec{v}\|}{2}&space;\&space;\&space;\Leftrightarrow&space;\theta&space;\in&space;\left[0,&space;\&space;\dfrac{\pi}{2}\right]" title="\bg_white \theta = \arcsin \dfrac{\|\vec{v}\|}{2} \ \ \Leftrightarrow \theta \in \left[0, \ \dfrac{\pi}{2}\right]" /></a></p>
  
 3. We use the item (2) to find the vector ```u``` and we compute ```theta``` like
 
