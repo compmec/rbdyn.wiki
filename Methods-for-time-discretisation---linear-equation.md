@@ -138,8 +138,9 @@ So, we classify the methods with differents values of ```α``` and ```β```.
 
 # TODO
 
-* Put the classification of differents methods
 * Put Newmark's method
+* Put the classification of implicit/explicit methods
 * Put the convergence analysis and the timestep ```Δt``` stable 
-* Show that if ```Δt``` is constant, we need to compute the matrix ```M``` and ```F``` once
-* If ```Δt``` is constant, finding the values of ```x````and ```v``` is just a matrix multiplication
+* Show that if ```Δt``` is constant
+    * We need to compute the matrix ```M``` and ```F``` once
+    * Finding the values of ```x``` and ```v``` is just a matrix multiplication
