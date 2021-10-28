@@ -1,4 +1,4 @@
-A disk of inertia ```Id``` is connected to an extremity of a bar with a distance of ```a``` of its center. This bar has length ```b``` and mass ```mb`` and in the other extremity is connected a piston of mass ```mp```.
+A disk of inertia ```Id``` is connected to an extremity of a bar with a distance of ```a``` of its center. This bar has length ```b``` and mass ```mb``` and in the other extremity is connected a piston of mass ```mp```.
 
 So, lets call ```(x, y)``` the position of the extremity of the bar connected to the disk, and ```(x+q, 0)``` the position of the piston.
 
